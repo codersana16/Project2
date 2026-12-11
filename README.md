@@ -67,7 +67,7 @@ Student-Management-System/
 
 ## Author
 
-**Sana **
+**Sana**
 
 ## License
 
